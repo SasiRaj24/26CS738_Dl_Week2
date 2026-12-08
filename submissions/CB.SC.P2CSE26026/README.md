@@ -65,4 +65,4 @@ ChatGPT was used to assist with dataset construction, code implementation, mathe
 - [x] The notebook executes successfully from beginning to end.
 - [x] My student-level `README.md` is included.
 - [x] My pull request contains only my own submission files.
-- [ ] I have completed the pull request description template.
+- [x] I have completed the pull request description template.
